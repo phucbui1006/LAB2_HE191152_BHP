@@ -1,0 +1,58 @@
+const movies = [
+  {
+    id: 1,
+    name: 'Avengers: Endgame',
+    genre: 'Action / Sci-Fi',
+    price: 120000,
+    quantity: 10,
+    status: 'Available',
+    img: '/images/movies.png',
+  },
+  {
+    id: 2,
+    name: 'Inception',
+    genre: 'Sci-Fi / Thriller',
+    price: 95000,
+    quantity: 8,
+    status: 'Available',
+    img: '/images/movies.png',
+  },
+  {
+    id: 3,
+    name: 'Interstellar',
+    genre: 'Adventure / Drama',
+    price: 110000,
+    quantity: 5,
+    status: 'Available',
+    img: '/images/movies.png',
+  },
+  {
+    id: 4,
+    name: 'Parasite',
+    genre: 'Drama / Thriller',
+    price: 85000,
+    quantity: 12,
+    status: 'Available',
+    img: '/images/movies.png',
+  },
+  {
+    id: 5,
+    name: 'Spider-Man: No Way Home',
+    genre: 'Action / Adventure',
+    price: 115000,
+    quantity: 6,
+    status: 'Available',
+    img: '/images/movies.png',
+  },
+  {
+    id: 6,
+    name: 'The Dark Knight',
+    genre: 'Action / Crime',
+    price: 100000,
+    quantity: 4,
+    status: 'Available',
+    img: '/images/movies.png',
+  },
+];
+
+export default movies;
